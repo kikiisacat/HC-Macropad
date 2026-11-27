@@ -3,7 +3,7 @@ title: "Macropad"
 github: "https://github.com/kikiisacat/HC-Macropad"
 description: "A macropad with a custom PCB"
 created_at: "2026-10-11"
-total_time: "11h 4m"
+total_time: "11h 16m"
 ---
 
 # October 12, 2026
@@ -50,3 +50,12 @@ I had to make firmware for the macropad as fabricate requires it. Since the sche
 ![](https://fabricate.hackclub-assets.com/b2ffdcb0f5802073976af11a22810e901dca710d78a54e287ca86015baf7b521/image-png/image.png)
 
 **Total time spent: 1h**
+
+# November 27, 2026: Clarification
+<!-- fabricate:entry 4064 -->
+
+I plan to 3D print the keycaps, and I have spare switches at home from the earlier projects. I can also cover most of the parts (such as LEDs, the dials, and diodes) out of pocket since they aren't too expensive, as well as order the PCB myself to save on shipping, which is why I don't have any cart screenshots and the grant amount is 0.
+
+![](https://fabricate.hackclub-assets.com/98f25fa2c144384b97e8f15f751f53f026f3a34c13a76c12d5447dcfce05f695/image-png/image.png)
+
+**Total time spent: 12m**

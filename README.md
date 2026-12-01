@@ -24,3 +24,8 @@ Install the [QMK firmware](firmware/README.md), then assign the F13–F24 keys t
 <img width="752" height="781" alt="image" src="https://github.com/user-attachments/assets/2ac7bad0-5bd3-44c3-a760-32831c46c6c5" />
 
 <img width="1174" height="850" alt="image" src="https://github.com/user-attachments/assets/509faf6c-1588-4a51-a4ab-4917d19df9c0" />
+
+# Final build
+I had to make the case a bit taller to accommodate for headers and I decided to use the included rotary encoder caps instead of 3D printing my own since the included ones felt a lot nicer. More changes are outlined in the most recent journal entry.
+
+![](https://fabricate.hackclub-assets.com/007e56f8632e674b0725bd75af002e567646e685f3f2fa31ae380dd941233d81/image-jpeg/IMG_4938.jpeg)

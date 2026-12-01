@@ -3,7 +3,7 @@ title: "Macropad"
 github: "https://github.com/kikiisacat/HC-Macropad"
 description: "A macropad with a custom PCB"
 created_at: "2026-10-11"
-total_time: "11h 16m"
+total_time: "14h 16m"
 ---
 
 # October 12, 2026
@@ -59,3 +59,18 @@ I plan to 3D print the keycaps, and I have spare switches at home from the earli
 ![](https://fabricate.hackclub-assets.com/98f25fa2c144384b97e8f15f751f53f026f3a34c13a76c12d5447dcfce05f695/image-png/image.png)
 
 **Total time spent: 12m**
+
+# November 30, 2026: The build
+<!-- fabricate:entry 4282 -->
+
+I started out by sorting through my mouser order and parts at my house and picking out the parts that were needed for this project. Afterwards, I began hand soldering the smaller parts like resistors, capacitors, and RGB lights, which was pretty hard since I didn't have a hot plate, but I was finally able to understand how important flux was. Next, I assmebled the through hole parts like diodes, the XIAO RP2040, and the GPIO expander. While I assembled, my 3D printer was running and printing out the keycaps and case. After soldering everything besides the encoders and switches, an initial firmware flash showed that all the LEDs responded, which was a good sign.
+
+![](https://fabricate.hackclub-assets.com/1269cf8b2a74d10c683d35f378d242198089948cfedaa10efbdf1f23f6ea6725/image-png/image.png)
+
+However, when I went to assemble the OLED, I realized it was physically impossible to solder down the headers because the other side was blocked by the XIAO RP2040, which was impossible to take out with just a single soldering iron. Additionally, when the switchplate was printed out, I realized the OLED window was misaligned. The OLED also was impossible to source because I used the Hackpad footprint and I could not find it online, and because of these three reasons I decided to scrap the OLED. Also, the case 3D model was designed around a PCB where the RP2040 was not on headers, and since it was on headers I had to expand the case height a few millimeters, and I also forgot the USB-C hole on the case so I had to make it on the spot. The previous case I turned in also had triangular supports to hold up the switchplate but after soldering, I realized the switchplate could stand up on its own and the triangles are just getting in the way of me placing it down, so I decided to remove them as well. The old case also had heatset inserts, but I realized it was physically impossible to screw in the screws with the switchplate on, so I scrapped them for "guides" that could fit in the M2 hole and hold the PCB in place.
+
+![](https://fabricate.hackclub-assets.com/007e56f8632e674b0725bd75af002e567646e685f3f2fa31ae380dd941233d81/image-jpeg/IMG_4938.jpeg)
+
+In the end, I was able to make a decent looking macropad with LED functions and functioning dials/switches. I learned how to make basic PCBs, source parts, and how to solder SMD components with an iron from this project, and I also learned how flux fixes all my problems and how to use a solder sucker fast.
+
+**Total time spent: 3h**
